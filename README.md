@@ -10,10 +10,6 @@ Free open-source course + paid full-stack starter kit. From learning to shipping
 ⚡ 3 commands to global deployment  
 🌍 5 languages: 繁中 · English · 日本語 · Español · Português (BR)
 
-<p align="center">
-  <img src="./asset/homepage.png" width="100%">
-</p>
-
 -----
 
 ## What Is VibeFast
